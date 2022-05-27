@@ -1,5 +1,6 @@
 reading REAL as halType="u32"
 
+```
 Component Pins:
 Owner   Type  Dir         Value  Name
     24  u32   OUT    0x00000283  lcec.0.Meca500.accel.x.raw
@@ -66,3 +67,4 @@ Owner   Type  Dir         Value  Name
     24  u32   OUT    0x00000000  lcec.0.Meca500.velocity.a4.raw
     24  u32   OUT    0x00000000  lcec.0.Meca500.velocity.a5.raw
     24  u32   OUT    0x00000000  lcec.0.Meca500.velocity.a6.raw
+```
